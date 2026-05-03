@@ -1,0 +1,64 @@
+.page {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+.header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+.back {
+  background: none;
+  border: none;
+  color: var(--text-secondary);
+  font-size: 14px;
+  padding: 6px;
+}
+.title {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+.dropzone {
+  border: 2px dashed var(--border);
+  border-radius: var(--radius-lg);
+  padding: 48px 24px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 150ms;
+  background: var(--bg);
+}
+.dropzone:hover, .dropzoneActive {
+  border-color: var(--accent);
+  background: var(--accent-light);
+}
+.dropIcon { font-size: 40px; margin-bottom: 12px; }
+.dropText {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+.dropSub { font-size: 13px; color: var(--text-muted); }
+.progressWrap { margin-top: 24px; }
+.progressBar {
+  height: 4px;
+  background: var(--bg-hover);
+  border-radius: 2px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+.progressFill {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 2px;
+  transition: width 300ms;
+}
+.progressText {
+  font-size: 13px;
+  color: var(--text-secondary);
+  text-align: center;
+}
+

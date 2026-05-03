@@ -1,0 +1,67 @@
+.dropzone {
+  border: 2px dashed var(--border);
+  border-radius: var(--radius-lg);
+  padding: 48px 24px;
+  background-color: var(--bg);
+  text-align: center;
+  transition: all 150ms;
+  position: relative;
+  cursor: pointer;
+}
+
+.dropzone:hover:not(.disabled) {
+  border-color: var(--accent);
+  background-color: var(--bg-hover);
+}
+.dropzone.active {
+  border-color: var(--accent);
+  background-color: var(--accent-light);
+}
+.dropzone.disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  pointer-events: none;
+}
+.icon {
+  font-size: 40px;
+  margin-bottom: 8px;
+}
+.title {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0;
+}
+.subtitle {
+  font-size: 13px;
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.formats {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+  margin-top: var(--spacing-2);
+}
+
+.fileInput {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.fileInput:disabled {
+  cursor: not-allowed;
+}
+
+
